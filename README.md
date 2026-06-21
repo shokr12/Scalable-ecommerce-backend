@@ -94,6 +94,9 @@ npm run dev
 - `GET /api/payments/:id` - Fetch payment details
 - `PATCH /api/payments/:id/status` - Update status (triggers payment notification)
 
+### Project URL
+https://roadmap.sh/projects/scalable-ecommerce-platform
+
 ### Notifications
 - `GET /api/notifications` - Retrieve all notification history logs
 - `GET /api/notifications/user/:userId` - Fetch logs for a specific user
